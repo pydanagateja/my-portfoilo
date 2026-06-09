@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pyda Naga Teja | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">NT</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Loading Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>NT<span class="logo-bracket">/&gt;</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#hero"         data-text="Home">Home</a></li>
+      <li><a href="#about"        data-text="About">About</a></li>
+      <li><a href="#skills"       data-text="Skills">Skills</a></li>
+      <li><a href="#projects"     data-text="Projects">Projects</a></li>
+      <li><a href="#education"    data-text="Education">Education</a></li>
+      <li><a href="#achievements" data-text="Achievements">Achievements</a></li>
+      <li><a href="#contact"      data-text="Contact">Contact</a></li>
+    </ul>
+    <a href="mailto:pydanagateja@gmail.com" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero">
+    <div class="hero-bg-text" aria-hidden="true">NAGA TEJA</div>
+
+    <div class="hero-left">
+      <div class="hero-chip">
+        <span class="chip-dot"></span> Available for opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="line-wrap"><span class="line-inner">Pyda</span></span>
+        <span class="line-wrap"><span class="line-inner gradient-text">Naga Teja</span></span>
+      </h1>
+      <div class="hero-role">
+        <span class="role-prefix">&gt;_</span>
+        <span id="typing"></span><span class="cursor-blink"></span>
+      </div>
+      <p class="hero-desc">
+        Building innovative web applications &amp; exploring the frontiers of Data Science and AI.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-glow">View Projects <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact"  class="btn-ghost">Let's Talk</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-val="100">0</span><span class="stat-plus">+</span><p>LeetCode</p></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num" data-val="4">0</span><span class="stat-plus">+</span><p>Projects</p></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num" data-val="5">0</span><span class="stat-plus">+</span><p>Certs</p></div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-card-wrap">
+        <div class="hero-glow-ring"></div>
+        <div class="hero-avatar-card">
+          <div class="avatar-initials">NT</div>
+          <div class="avatar-label">
+            <span class="al-dot"></span>
+            <span>CSE · Data Science</span>
+          </div>
+        </div>
+        <div class="orbit-ring r1"><div class="o-dot d1"></div></div>
+        <div class="orbit-ring r2"><div class="o-dot d2"></div></div>
+        <div class="orbit-ring r3"><div class="o-dot d3"></div></div>
+        <div class="skill-bubble sb1">Python</div>
+        <div class="skill-bubble sb2">ML</div>
+        <div class="skill-bubble sb3">React</div>
+        <div class="skill-bubble sb4">DSA</div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll</span>
+    </div>
+
+    <div class="hero-socials">
+      <a href="mailto:pydanagateja@gmail.com"                                         aria-label="Email"   ><i class="fas fa-envelope"></i></a>
+      <a href="https://github.com/pydanagateja"                    target="_blank" rel="noopener" aria-label="GitHub"   ><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/pyda-naga-teja-98b808324/" target="_blank" rel="noopener" aria-label="LinkedIn" ><i class="fab fa-linkedin"></i></a>
+      <a href="https://leetcode.com/u/pyda_nagateja_26/"           target="_blank" rel="noopener" aria-label="LeetCode" ><i class="fas fa-code"></i></a>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-label">01 / About</div>
+      <h2 class="sec-title">Who <span class="gradient-text">Am I?</span></h2>
+      <div class="about-wrap">
+        <div class="about-img-side" data-tilt>
+          <div class="about-img-box">
+            <div class="about-initials">NT</div>
+            <div class="about-img-deco"></div>
+          </div>
+          <div class="about-links">
+            <a href="https://github.com/pydanagateja" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://leetcode.com/u/pyda_nagateja_26/" target="_blank" rel="noopener"><i class="fas fa-code"></i> LeetCode</a>
+          </div>
+        </div>
+        <div class="about-text-side">
+          <p>Hey! I'm <strong>Pyda Naga Teja</strong>, a passionate B.Tech student at <strong>Mohan Babu University</strong> majoring in <strong>CSE (Data Science)</strong>.</p>
+          <p>I bridge the gap between beautiful UIs and powerful data-driven backends. When I'm not coding, I'm solving problems on LeetCode or experimenting with ML models.</p>
+          <div class="about-interests">
+            <div class="interest"><i class="fas fa-globe"></i><span>Web Dev</span></div>
+            <div class="interest"><i class="fas fa-brain"></i><span>AI / ML</span></div>
+            <div class="interest"><i class="fas fa-chart-bar"></i><span>Data Science</span></div>
+            <div class="interest"><i class="fas fa-cloud"></i><span>Cloud</span></div>
+          </div>
+          <div class="about-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            <span>Python</span><span>C++</span><span>DSA</span><span>Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section id="skills">
+    <div class="container">
+      <div class="sec-label">02 / Skills</div>
+      <h2 class="sec-title">My <span class="gradient-text">Expertise</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-top">
+            <span class="sk-icon"><i class="fab fa-html5"></i></span>
+            <span class="sk-pct">90%</span>
+          </div>
+          <h3>HTML5</h3>
+          <div class="sk-bar"><div class="sk-fill" data-w="90"></div></div>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-top">
+            <span class="sk-icon"><i class="fab fa-css3-alt"></i></span>
+            <span class="sk-pct">85%</span>
+          </div>
+          <h3>CSS3</h3>
+          <div class="sk-bar"><div class="sk-fill" data-w="85"></div></div>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-top">
+            <span class="sk-icon"><i class="fab fa-js-square"></i></span>
+            <span class="sk-pct">80%</span>
+          </div>
+          <h3>JavaScript</h3>
+          <div class="sk-bar"><div class="sk-fill" data-w="80"></div></div>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-top">
+            <span class="sk-icon"><i class="fab fa-python"></i></span>
+            <span class="sk-pct">85%</span>
+          </div>
+          <h3>Python</h3>
+          <div class="sk-bar"><div class="sk-fill" data-w="85"></div></div>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-top">
+            <span class="sk-icon"><i class="fas fa-code"></i></span>
+            <span class="sk-pct">75%</span>
+          </div>
+          <h3>C++</h3>
+          <div class="sk-bar"><div class="sk-fill" data-w="75"></div></div>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-top">
+            <span class="sk-icon"><i class="fas fa-sitemap"></i></span>
+            <span class="sk-pct">78%</span>
+          </div>
+          <h3>DSA</h3>
+          <div class="sk-bar"><div class="sk-fill" data-w="78"></div></div>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-top">
+            <span class="sk-icon"><i class="fab fa-git-alt"></i></span>
+            <span class="sk-pct">82%</span>
+          </div>
+          <h3>Git &amp; GitHub</h3>
+          <div class="sk-bar"><div class="sk-fill" data-w="82"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="sec-label">03 / Projects</div>
+      <h2 class="sec-title">Featured <span class="gradient-text">Work</span></h2>
+      <div class="projects-grid">
+
+        <div class="proj-card featured" data-tilt>
+          <div class="proj-number">01</div>
+          <div class="proj-icon"><i class="fas fa-robot"></i></div>
+          <h3>NeoCart AI E-Commerce</h3>
+          <p>AI-powered e-commerce platform with smart product recommendations, real-time search, and a seamless shopping experience.</p>
+          <div class="proj-stack"><span>HTML</span><span>CSS</span><span>JS</span><span>AI</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/pydanagateja" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+            <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+          <div class="proj-glow"></div>
+        </div>
+
+        <div class="proj-card" data-tilt>
+          <div class="proj-number">02</div>
+          <div class="proj-icon"><i class="fas fa-user-astronaut"></i></div>
+          <h3>Portfolio Website</h3>
+          <p>A stunning personal portfolio with glassmorphism, particle animations, 3D tilt effects, and smooth scroll interactions.</p>
+          <div class="proj-stack"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/pydanagateja" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+            <a href="https://pydanagateja.github.io" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+          <div class="proj-glow"></div>
+        </div>
+
+        <div class="proj-card" data-tilt>
+          <div class="proj-number">03</div>
+          <div class="proj-icon"><i class="fas fa-terminal"></i></div>
+          <h3>DSA Solutions Hub</h3>
+          <p>Curated LeetCode solutions with time/space complexity analysis and multiple approaches for 100+ problems.</p>
+          <div class="proj-stack"><span>Python</span><span>C++</span><span>DSA</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/pydanagateja" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+            <a href="https://leetcode.com/u/pyda_nagateja_26/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> LeetCode</a>
+          </div>
+          <div class="proj-glow"></div>
+        </div>
+
+        <div class="proj-card coming" data-tilt>
+          <div class="proj-number">04</div>
+          <div class="proj-icon"><i class="fas fa-flask"></i></div>
+          <h3>AI / ML Project <span class="badge-soon">Soon</span></h3>
+          <p>An upcoming deep learning project exploring NLP and computer vision. Currently in active development.</p>
+          <div class="proj-stack"><span>Python</span><span>TensorFlow</span><span>NLP</span></div>
+          <div class="proj-links"><span class="wip"><i class="fas fa-hammer"></i> In Progress</span></div>
+          <div class="proj-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EDUCATION ═══════════════ -->
+  <section id="education">
+    <div class="container">
+      <div class="sec-label">04 / Education</div>
+      <h2 class="sec-title">My <span class="gradient-text">Journey</span></h2>
+      <div class="edu-card" data-tilt>
+        <div class="edu-year">2023 — 2027</div>
+        <div class="edu-body">
+          <div class="edu-icon-wrap"><i class="fas fa-graduation-cap"></i></div>
+          <div>
+            <h3>Mohan Babu University</h3>
+            <span class="edu-badge">B.Tech · CSE (Data Science)</span>
+            <p>Studying core CS fundamentals alongside specialised data science — machine learning, statistical analysis, big data, and AI engineering.</p>
+            <div class="edu-tags">
+              <span>Data Science</span><span>Machine Learning</span><span>Algorithms</span><span>Statistics</span><span>AI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ACHIEVEMENTS ═══════════════ -->
+  <section id="achievements">
+    <div class="container">
+      <div class="sec-label">05 / Achievements</div>
+      <h2 class="sec-title">By The <span class="gradient-text">Numbers</span></h2>
+      <div class="ach-grid">
+        <div class="ach-card" data-tilt>
+          <div class="ach-bg-num">100</div>
+          <i class="fas fa-code ach-icon"></i>
+          <div class="ach-count" data-target="100">0</div>
+          <h3>LeetCode Problems</h3>
+          <p>Arrays, trees, graphs &amp; DP</p>
+          <a href="https://leetcode.com/u/pyda_nagateja_26/" target="_blank" rel="noopener" class="ach-link">View Profile <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="ach-card" data-tilt>
+          <div class="ach-bg-num">5</div>
+          <i class="fas fa-certificate ach-icon"></i>
+          <div class="ach-count" data-target="5">0</div>
+          <h3>Certifications</h3>
+          <p>Web Dev, Python &amp; Data Science</p>
+        </div>
+        <div class="ach-card" data-tilt>
+          <div class="ach-bg-num">2</div>
+          <i class="fas fa-briefcase ach-icon"></i>
+          <div class="ach-count" data-target="2">0</div>
+          <h3>Internships</h3>
+          <p>Real-world experience gained</p>
+        </div>
+        <div class="ach-card" data-tilt>
+          <div class="ach-bg-num">4</div>
+          <i class="fas fa-layer-group ach-icon"></i>
+          <div class="ach-count" data-target="4">0</div>
+          <h3>Projects Built</h3>
+          <p>From concept to deployment</p>
+          <a href="#projects" class="ach-link">See Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="sec-label">06 / Contact</div>
+      <h2 class="sec-title">Let's <span class="gradient-text">Connect</span></h2>
+      <p class="contact-sub">Have a project in mind or just want to say hi? My inbox is always open.</p>
+      <div class="contact-wrap">
+        <div class="contact-left">
+          <a href="mailto:pydanagateja@gmail.com" class="c-item">
+            <div class="c-icon"><i class="fas fa-envelope"></i></div>
+            <div><h4>Email</h4><span>pydanagateja@gmail.com</span></div>
+            <i class="fas fa-arrow-right c-arrow"></i>
+          </a>
+          <a href="https://github.com/pydanagateja" target="_blank" rel="noopener" class="c-item">
+            <div class="c-icon"><i class="fab fa-github"></i></div>
+            <div><h4>GitHub</h4><span>github.com/pydanagateja</span></div>
+            <i class="fas fa-arrow-right c-arrow"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/pyda-naga-teja-98b808324/" target="_blank" rel="noopener" class="c-item">
+            <div class="c-icon"><i class="fab fa-linkedin"></i></div>
+            <div><h4>LinkedIn</h4><span>pyda-naga-teja</span></div>
+            <i class="fas fa-arrow-right c-arrow"></i>
+          </a>
+          <a href="https://leetcode.com/u/pyda_nagateja_26/" target="_blank" rel="noopener" class="c-item">
+            <div class="c-icon"><i class="fas fa-code"></i></div>
+            <div><h4>LeetCode</h4><span>pyda_nagateja_26</span></div>
+            <i class="fas fa-arrow-right c-arrow"></i>
+          </a>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="f-group">
+              <input type="text"  id="fname" name="name"    placeholder=" " required />
+              <label for="fname">Your Name</label>
+            </div>
+            <div class="f-group">
+              <input type="email" id="femail" name="email"  placeholder=" " required />
+              <label for="femail">Your Email</label>
+            </div>
+          </div>
+          <div class="f-group">
+            <input type="text" id="fsubject" name="subject" placeholder=" " />
+            <label for="fsubject">Subject</label>
+          </div>
+          <div class="f-group">
+            <textarea id="fmsg" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="fmsg">Message</label>
+          </div>
+          <button type="submit" class="btn-glow full">
+            <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+            <span class="btn-shimmer"></span>
+          </button>
+          <p id="form-note"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo"><span class="logo-bracket">&lt;</span>NT<span class="logo-bracket">/&gt;</span></div>
+      <p>Designed &amp; Built with <i class="fas fa-heart" style="color:#ff6b9d"></i> by <strong>Pyda Naga Teja</strong></p>
+      <p class="footer-sub">CSE (Data Science) · Mohan Babu University · &copy; <span id="year"></span></p>
+      <div class="footer-socials">
+        <a href="mailto:pydanagateja@gmail.com"                                            aria-label="Email"   ><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/pydanagateja"                    target="_blank" rel="noopener" aria-label="GitHub"   ><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/pyda-naga-teja-98b808324/" target="_blank" rel="noopener" aria-label="LinkedIn" ><i class="fab fa-linkedin"></i></a>
+        <a href="https://leetcode.com/u/pyda_nagateja_26/"           target="_blank" rel="noopener" aria-label="LeetCode" ><i class="fas fa-code"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
